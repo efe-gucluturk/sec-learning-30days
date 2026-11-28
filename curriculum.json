@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "day": 1,
+    "week": 1,
+    "theme": "Networking & Protocols",
+    "folder": "week1/day01_pcap_reader",
+    "title": "PCAP File Reader & Protocol Counter",
+    "summary": "Parse the classic libpcap file format with struct, walk Ethernet/IPv4 headers and count packets per protocol and per host.",
+    "status": "pending"
+  },
+  {
+    "id": 2,
+    "day": 2,
+    "week": 1,
+    "theme": "Networking & Protocols",
+    "folder": "week1/day02_tcp_udp_decoder",
+    "title": "TCP/UDP Header Decoder & Flag Analyzer",
+    "summary": "Decode raw TCP and UDP headers from bytes, explain TCP flags and flag suspicious combinations such as NULL, FIN and Xmas scans.",
+    "status": "pending"
+  },
+  {
+    "id": 3,
+    "day": 3,
+    "week": 1,
+    "theme": "Networking & Protocols",
+    "folder": "week1/day03_arp_spoof_detector",
+    "title": "ARP Table Spoofing Detector",
+    "summary": "Parse ARP table snapshots (arp -a style text), track IP-to-MAC changes over time and report duplicate or changing MAC addresses.",
+    "status": "pending"
+  },
+  {
+    "id": 4,
+    "day": 4,
+    "week": 1,
+    "theme": "Networking & Protocols",
+    "folder": "week1/day04_dns_wire_parser",
+    "title": "DNS Wire-Format Builder & Parser",
+    "summary": "Build DNS query packets and parse responses in wire format, including name compression pointers and A/AAAA/CNAME/MX records.",
+    "status": "pending"
+  },
+  {
+    "id": 5,
+    "day": 5,
+    "week": 1,
+    "theme": "Networking & Protocols",
+    "folder": "week1/day05_flow_aggregator",
+    "title": "Network Flow Aggregator & Top Talkers",
+    "summary": "Group connection records from a CSV into 5-tuple flows, compute bytes and durations, and list top talkers and rare destination ports.",
+    "status": "pending"
+  },
+  {
+    "id": 6,
+    "day": 6,
+    "week": 1,
+    "theme": "Networking & Protocols",
+    "folder": "week1/day06_firewall_simulator",
+    "title": "Firewall Rule Simulator & Shadow Detector",
+    "summary": "Evaluate ordered allow/deny rules with CIDR and port ranges against packets, and detect shadowed or redundant rules.",
+    "status": "pending"
+  },
+  {
+    "id": 7,
+    "day": 7,
+    "week": 1,
+    "theme": "Networking & Protocols",
+    "folder": "week1/day07_network_triage_report",
+    "title": "Week-1 Capstone: Network Triage Report",
+    "summary": "Combine a PCAP summary, flow statistics and simple heuristics into a Markdown triage report for one capture file.",
+    "status": "pending"
+  },
+  {
+    "id": 8,
+    "day": 8,
+    "week": 2,
+    "theme": "Log Analysis & Detection",
+    "folder": "week2/day08_log_normalizer",
+    "title": "Multi-Format Log Normalizer",
+    "summary": "Parse syslog, Apache/Nginx combined and JSON log lines into one common event schema with timestamps in UTC.",
+    "status": "pending"
+  },
+  {
+    "id": 9,
+    "day": 9,
+    "week": 2,
+    "theme": "Log Analysis & Detection",
+    "folder": "week2/day09_bruteforce_window",
+    "title": "Sliding-Window Brute-Force Detector",
+    "summary": "Detect brute-force and password-spraying patterns in authentication events using per-source and per-user sliding time windows.",
+    "status": "pending"
+  },
+  {
+    "id": 10,
+    "day": 10,
+    "week": 2,
+    "theme": "Log Analysis & Detection",
+    "folder": "week2/day10_json_rule_engine",
+    "title": "Mini Detection Rule Engine",
+    "summary": "Load detection rules from JSON (field equals/contains/regex, and/or/not, thresholds) and evaluate them against normalized events.",
+    "status": "pending"
+  },
+  {
+    "id": 11,
+    "day": 11,
+    "week": 2,
+    "theme": "Log Analysis & Detection",
+    "folder": "week2/day11_anomaly_baseline",
+    "title": "Statistical Anomaly Detector",
+    "summary": "Build per-host baselines of event counts and flag outliers with z-score and EWMA, explaining why each alert fired.",
+    "status": "pending"
+  },
+  {
+    "id": 12,
+    "day": 12,
+    "week": 2,
+    "theme": "Log Analysis & Detection",
+    "folder": "week2/day12_windows_logon_analyzer",
+    "title": "Windows Logon Event Analyzer",
+    "summary": "Analyze exported Windows Security events (4624, 4625, 4672, 4720) to summarize logon types, failed logons and new privileged sessions.",
+    "status": "pending"
+  },
+  {
+    "id": 13,
+    "day": 13,
+    "week": 2,
+    "theme": "Log Analysis & Detection",
+    "folder": "week2/day13_impossible_travel",
+    "title": "Impossible Travel Detector",
+    "summary": "Use the haversine formula on login locations and timestamps to flag sign-ins that would require impossible travel speeds.",
+    "status": "pending"
+  },
+  {
+    "id": 14,
+    "day": 14,
+    "week": 2,
+    "theme": "Log Analysis & Detection",
+    "folder": "week2/day14_detection_pipeline",
+    "title": "Week-2 Capstone: Mini Detection Pipeline",
+    "summary": "Chain normalize, detect and alert stages into one pipeline that outputs JSON alerts with severity and a daily SOC summary.",
+    "status": "pending"
+  },
+  {
+    "id": 15,
+    "day": 15,
+    "week": 3,
+    "theme": "Web Application Security (Defensive)",
+    "folder": "week3/day15_csp_grader",
+    "title": "Security Header & CSP Policy Grader",
+    "summary": "Parse Content-Security-Policy and other security headers from raw header text and give a graded score with fix suggestions.",
+    "status": "pending"
+  },
+  {
+    "id": 16,
+    "day": 16,
+    "week": 3,
+    "theme": "Web Application Security (Defensive)",
+    "folder": "week3/day16_jwt_inspector",
+    "title": "JWT Inspector & Validator",
+    "summary": "Decode JWTs, verify HS256 signatures with hmac, and flag alg=none, missing or expired exp, weak secrets and audience mismatches.",
+    "status": "pending"
+  },
+  {
+    "id": 17,
+    "day": 17,
+    "week": 3,
+    "theme": "Web Application Security (Defensive)",
+    "folder": "week3/day17_output_encoder",
+    "title": "Context-Aware Output Encoding Library",
+    "summary": "Implement HTML body, HTML attribute, JavaScript string and URL encoding, and prove each against a table of XSS test vectors.",
+    "status": "pending"
+  },
+  {
+    "id": 18,
+    "day": 18,
+    "week": 3,
+    "theme": "Web Application Security (Defensive)",
+    "folder": "week3/day18_csrf_tokens",
+    "title": "CSRF Token Generator & Validator",
+    "summary": "Create time-bound, session-bound CSRF tokens with HMAC and validate them with constant-time comparison and clear failure reasons.",
+    "status": "pending"
+  },
+  {
+    "id": 19,
+    "day": 19,
+    "week": 3,
+    "theme": "Web Application Security (Defensive)",
+    "folder": "week3/day19_rate_limiter",
+    "title": "Rate Limiter Algorithms",
+    "summary": "Implement token bucket, fixed window and sliding window rate limiters with an injectable clock and compare their behaviour.",
+    "status": "pending"
+  },
+  {
+    "id": 20,
+    "day": 20,
+    "week": 3,
+    "theme": "Web Application Security (Defensive)",
+    "folder": "week3/day20_sqli_fix_demo",
+    "title": "SQL Injection: Vulnerable vs Fixed",
+    "summary": "Write a tiny sqlite3 user lookup in a vulnerable and a parameterized version, and show with tests that only the fixed one resists injection.",
+    "status": "pending"
+  },
+  {
+    "id": 21,
+    "day": 21,
+    "week": 3,
+    "theme": "Web Application Security (Defensive)",
+    "folder": "week3/day21_http_request_auditor",
+    "title": "Week-3 Capstone: HTTP Request Auditor",
+    "summary": "Parse raw HTTP request files and flag SQLi, XSS, path traversal, oversized inputs and missing auth headers in a Markdown report.",
+    "status": "pending"
+  },
+  {
+    "id": 22,
+    "day": 22,
+    "week": 4,
+    "theme": "Applied Cryptography",
+    "folder": "week4/day22_password_hashing",
+    "title": "Password Hashing Lab",
+    "summary": "Compare plain SHA-256, PBKDF2 and scrypt from hashlib, store salted hashes in a portable format and verify them safely.",
+    "status": "pending"
+  },
+  {
+    "id": 23,
+    "day": 23,
+    "week": 4,
+    "theme": "Applied Cryptography",
+    "folder": "week4/day23_hmac_integrity",
+    "title": "HMAC Message Authentication & Tamper Detection",
+    "summary": "Sign and verify messages and files with HMAC-SHA256, detect tampering, and demonstrate why plain hash(key + message) is unsafe.",
+    "status": "pending"
+  },
+  {
+    "id": 24,
+    "day": 24,
+    "week": 4,
+    "theme": "Applied Cryptography",
+    "folder": "week4/day24_vigenere_breaker",
+    "title": "Vigenere Cipher Breaker",
+    "summary": "Encrypt with Vigenere and break it using index of coincidence and frequency analysis to recover the key length and key.",
+    "status": "pending"
+  },
+  {
+    "id": 25,
+    "day": 25,
+    "week": 4,
+    "theme": "Applied Cryptography",
+    "folder": "week4/day25_rsa_from_scratch",
+    "title": "Textbook RSA From Scratch",
+    "summary": "Implement Miller-Rabin, key generation, modular inverse, encryption and signing with small keys, and explain why textbook RSA is unsafe.",
+    "status": "pending"
+  },
+  {
+    "id": 26,
+    "day": 26,
+    "week": 4,
+    "theme": "Applied Cryptography",
+    "folder": "week4/day26_diffie_hellman_mitm",
+    "title": "Diffie-Hellman Exchange & MITM Simulation",
+    "summary": "Simulate a Diffie-Hellman key exchange between two parties, then a man-in-the-middle attack, and show how authentication stops it.",
+    "status": "pending"
+  },
+  {
+    "id": 27,
+    "day": 27,
+    "week": 4,
+    "theme": "Applied Cryptography",
+    "folder": "week4/day27_encrypt_then_mac",
+    "title": "Encrypt-then-MAC File Protector",
+    "summary": "Build an educational stream cipher from HMAC-SHA256 in counter mode with encrypt-then-MAC, and reject any modified ciphertext.",
+    "status": "pending"
+  },
+  {
+    "id": 28,
+    "day": 28,
+    "week": 4,
+    "theme": "Applied Cryptography",
+    "folder": "week4/day28_merkle_integrity",
+    "title": "Merkle Tree File Integrity Checker",
+    "summary": "Build a Merkle tree over a directory's files, detect changed files from the root hash, and produce and verify inclusion proofs.",
+    "status": "pending"
+  },
+  {
+    "id": 29,
+    "day": 29,
+    "week": 5,
+    "theme": "Final Projects",
+    "folder": "week5/day29_secret_scanner",
+    "title": "Final Project 1: Local Secret Scanner",
+    "summary": "Scan a folder for leaked secrets using regex signatures and Shannon entropy, support an allowlist, and output a JSON findings report.",
+    "status": "pending"
+  },
+  {
+    "id": 30,
+    "day": 30,
+    "week": 5,
+    "theme": "Final Projects",
+    "folder": "week5/day30_host_baseline_drift",
+    "title": "Final Project 2: Host Baseline & Drift Report",
+    "summary": "Record a baseline of file hashes and permissions plus a listening-ports snapshot from a text file, then diff later runs into a Markdown/HTML drift report.",
+    "status": "pending"
+  }
+]
