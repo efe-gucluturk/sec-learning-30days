@@ -30,7 +30,8 @@ function Get-Curriculum {
 
 # --- 0. Wait for the 7-day lab to finish first ---
 if (Test-Path $WeekLabCurriculum) {
-    $weekPending = @(Get-Content -Path $WeekLabCurriculum -Raw | ConvertFrom-Json | Where-Object { $_.status -eq "pending" })
+    $weekItems = @(Get-Content -Path $WeekLabCurriculum -Raw | ConvertFrom-Json)
+    $weekPending = @($weekItems | Where-Object { $_.status -eq "pending" })
     if ($weekPending.Count -gt 0) {
         Write-Log "7-day lab still has $($weekPending.Count) pending exercise(s); waiting."
         exit 0
