@@ -25,12 +25,14 @@ function Stop-MonthSchedule {
 }
 
 function Get-Curriculum {
-    return @(Get-Content -Path $CurriculumPath -Raw | ConvertFrom-Json)
+    $parsed = (Get-Content -Path $CurriculumPath -Raw | ConvertFrom-Json)
+    return @($parsed | ForEach-Object { $_ })
 }
 
 # --- 0. Wait for the 7-day lab to finish first ---
 if (Test-Path $WeekLabCurriculum) {
-    $weekItems = @(Get-Content -Path $WeekLabCurriculum -Raw | ConvertFrom-Json)
+    # Parentheses make Windows PowerShell 5.1 unroll the JSON array into its items.
+    $weekItems = (Get-Content -Path $WeekLabCurriculum -Raw | ConvertFrom-Json)
     $weekPending = @($weekItems | Where-Object { $_.status -eq "pending" })
     if ($weekPending.Count -gt 0) {
         Write-Log "7-day lab still has $($weekPending.Count) pending exercise(s); waiting."
