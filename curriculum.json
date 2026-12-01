@@ -7,7 +7,7 @@
     "folder": "week1/day01_pcap_reader",
     "title": "PCAP File Reader & Protocol Counter",
     "summary": "Parse the classic libpcap file format with struct, walk Ethernet/IPv4 headers and count packets per protocol and per host.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 2,
