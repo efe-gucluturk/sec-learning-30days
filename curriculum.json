@@ -27,7 +27,7 @@
     "folder": "week1/day03_arp_spoof_detector",
     "title": "ARP Table Spoofing Detector",
     "summary": "Parse ARP table snapshots (arp -a style text), track IP-to-MAC changes over time and report duplicate or changing MAC addresses.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 4,
