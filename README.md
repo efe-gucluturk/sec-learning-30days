@@ -42,7 +42,7 @@ pytest week1/day01_pcap_reader
 | # | Week | Folder | Exercise | Status |
 |---|------|--------|----------|--------|
 | 1 | 1 | `week1/day01_pcap_reader` | PCAP File Reader & Protocol Counter | Completed |
-| 2 | 1 | `week1/day02_tcp_udp_decoder` | TCP/UDP Header Decoder & Flag Analyzer | Pending |
+| 2 | 1 | `week1/day02_tcp_udp_decoder` | TCP/UDP Header Decoder & Flag Analyzer | Completed |
 | 3 | 1 | `week1/day03_arp_spoof_detector` | ARP Table Spoofing Detector | Pending |
 | 4 | 1 | `week1/day04_dns_wire_parser` | DNS Wire-Format Builder & Parser | Pending |
 | 5 | 1 | `week1/day05_flow_aggregator` | Network Flow Aggregator & Top Talkers | Pending |

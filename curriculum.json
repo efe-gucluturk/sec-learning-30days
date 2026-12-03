@@ -17,7 +17,7 @@
     "folder": "week1/day02_tcp_udp_decoder",
     "title": "TCP/UDP Header Decoder & Flag Analyzer",
     "summary": "Decode raw TCP and UDP headers from bytes, explain TCP flags and flag suspicious combinations such as NULL, FIN and Xmas scans.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 3,
