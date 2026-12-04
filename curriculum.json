@@ -37,7 +37,7 @@
     "folder": "week1/day04_dns_wire_parser",
     "title": "DNS Wire-Format Builder & Parser",
     "summary": "Build DNS query packets and parse responses in wire format, including name compression pointers and A/AAAA/CNAME/MX records.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "id": 5,
